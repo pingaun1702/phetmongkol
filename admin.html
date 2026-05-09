@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">Admin Panel</div>
+  <nav>
+    <a href="orders.html">ดูออเดอร์</a>
+    <a href="products.html">หน้าสินค้า</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>เพิ่มสินค้า</h1>
+  <input id="name" class="input" placeholder="ชื่อสินค้า">
+  <input id="price" class="input" type="number" placeholder="ราคา">
+  <input id="image" class="input" placeholder="URL รูปภาพ">
+  <textarea id="usage" class="input" placeholder="วิธีใช้"></textarea>
+  <input id="stock" class="input" type="number" placeholder="สต็อก">
+  <button class="btn" onclick="addProduct()">เพิ่มสินค้า</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
